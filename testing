@@ -1,0 +1,15 @@
+# I am using PIP 25.3
+from selenium import webdriver
+from selenium.webdriver.chrome.service import service
+import time
+
+
+service = service(executable_path="chromedriver.exe")
+driver = webdriver.chrome(service=service)
+
+driver.get("https://google.com")
+
+time.sleep(10)
+
+driver.quit()
+
